@@ -437,5 +437,233 @@
         }
       ]
     }
+  },
+  {
+    "id": "t-20261124-1406",
+    "date": "2026-11-24",
+    "time": "14:06",
+    "source": "Store",
+    "score": 40,
+    "fc": 15,
+    "tc": 15,
+    "ph": 8.7,
+    "ta": 0,
+    "ch": 599,
+    "cya": 5,
+    "fe": 0.1,
+    "cu": 0.4,
+    "po4": 0,
+    "salt": 2837,
+    "nextTest": "2026-12-01",
+    "createdAt": "2026-11-25T00:43:19Z",
+    "edits": [
+      {
+        "at": "2026-11-25T00:43:19Z",
+        "what": "Imported from the store's emailed PDF (verified); metals step left out and steps renumbered; generic product names; chlorine neutraliser and stain and scale preventer have no mapped generic name (plain description used)."
+      }
+    ],
+    "plan": {
+      "steps": [
+        {
+          "n": 1,
+          "key": "ta",
+          "title": "Raise alkalinity",
+          "items": [
+            {
+              "kind": "do",
+              "text": "With the pump running, spread alkalinity increaser over the water: **12 lb 10 oz** in total, never more than **9 lb** at once."
+            },
+            {
+              "kind": "do",
+              "text": "Retest after adding half."
+            },
+            {
+              "kind": "wait",
+              "text": "If you add it in more than one dose, wait **4 hours** between doses."
+            },
+            {
+              "kind": "wait",
+              "text": "Wait **4 hours** after the last dose."
+            }
+          ],
+          "notes": [
+            {
+              "kind": "tip",
+              "text": "Don't add it on the same day as calcium increaser."
+            },
+            {
+              "kind": "tip",
+              "text": "Changing alkalinity also changes pH. Retest both afterwards."
+            }
+          ]
+        },
+        {
+          "n": 2,
+          "key": "ph",
+          "title": "Lower pH",
+          "items": [
+            {
+              "kind": "choose",
+              "lead": "Use one acid, never both:",
+              "options": [
+                {
+                  "name": "Muriatic acid",
+                  "amount": "**46 fl oz** in total",
+                  "detail": "Never more than **15 fl oz** at once."
+                },
+                {
+                  "name": "Dry acid",
+                  "amount": "**3 lb 9 oz** in total",
+                  "detail": "Never more than **1 lb 2 oz** at once."
+                }
+              ]
+            },
+            {
+              "kind": "do",
+              "text": "Add each dose to a bucket with at least **1 gallon** of pool water (acid into water, never water into acid), then pour it in with the pump running."
+            },
+            {
+              "kind": "do",
+              "text": "Retest after adding half."
+            },
+            {
+              "kind": "wait",
+              "text": "Wait **4 hours** between doses and **4 hours** after the last one."
+            }
+          ],
+          "notes": [
+            {
+              "kind": "tip",
+              "text": "Changing pH also changes alkalinity. Retest both afterwards."
+            }
+          ]
+        },
+        {
+          "n": 3,
+          "key": "ch",
+          "title": "Prevent scale (high calcium)",
+          "items": [
+            {
+              "kind": "do",
+              "text": "With the pump running, add stain and scale preventer: **6 fl oz**, once a month."
+            },
+            {
+              "kind": "wait",
+              "text": "Wait **30 minutes**."
+            }
+          ],
+          "notes": [
+            {
+              "kind": "tip",
+              "text": "Keep an eye on calcium hardness through the season."
+            },
+            {
+              "kind": "tip",
+              "text": "Don't add water clarifier or algaecide on the same day."
+            }
+          ]
+        },
+        {
+          "n": 4,
+          "key": "fc",
+          "title": "Lower free chlorine",
+          "items": [
+            {
+              "kind": "do",
+              "text": "With the pump running, add chlorine neutraliser: **1 lb 9 oz**."
+            },
+            {
+              "kind": "wait",
+              "text": "Wait **30 minutes**."
+            }
+          ],
+          "notes": [
+            {
+              "kind": "safety",
+              "text": "Don't swim until free chlorine is **2–4 ppm**."
+            },
+            {
+              "kind": "tip",
+              "text": "Don't add more than this amount. Turn the salt generator down if chlorine stays high."
+            }
+          ]
+        },
+        {
+          "n": 5,
+          "key": "cya",
+          "title": "Raise stabiliser (CYA)",
+          "items": [
+            {
+              "kind": "do",
+              "text": "Clean the filter."
+            },
+            {
+              "kind": "choose",
+              "lead": "Add one of these:",
+              "options": [
+                {
+                  "name": "Liquid stabiliser",
+                  "amount": "**1 gal 34 fl oz**",
+                  "detail": "Pour into the skimmer with the pump running."
+                },
+                {
+                  "name": "Granular stabiliser",
+                  "amount": "**3 lb 6 oz**",
+                  "detail": "In two halves: mix each in a bucket of pool water, pour into the skimmer, wait **2 hours** between halves."
+                }
+              ]
+            },
+            {
+              "kind": "wait",
+              "text": "Wait **2 hours**."
+            }
+          ],
+          "notes": [
+            {
+              "kind": "tip",
+              "text": "With granular, don't clean the filter for **72 hours**. Retest after **24 hours** (liquid) or **72 hours** (granular)."
+            },
+            {
+              "kind": "tip",
+              "text": "Don't add phosphate remover during this treatment."
+            }
+          ]
+        }
+      ],
+      "weekly": [
+        {
+          "item": "Salt generator",
+          "amount": "FC **1–4 ppm**",
+          "note": "Set the generator to hold this"
+        },
+        {
+          "item": "Shock",
+          "amount": "**10 oz**",
+          "note": null
+        },
+        {
+          "item": "Weekly maintenance treatment",
+          "amount": "**5 fl oz**",
+          "note": null
+        },
+        {
+          "item": "Algaecide",
+          "amount": "**3 fl oz**",
+          "note": "Only with heavy use, animals or debris"
+        }
+      ],
+      "claudeNotes": {
+        "overall": [
+          "Free and total chlorine both read exactly **15**, as on Nov 9, when alkalinity also read **0**. Chlorine this high can throw off the pH and alkalinity tests, and alkalinity **0** with pH **8.7** is unlikely to be real. Worth asking the store whether to bring chlorine down (step 4) and retest before adding the full **12 lb 10 oz** in step 1.",
+          "Free chlorine has been above **4** on **4** of the last **5** tests (**15**, **13.8**, **13.1**, **15**; Nov 18 was **1.46**). That points to the salt generator output being set high; the store's step 4 tip says to turn it down.",
+          "Stabiliser (CYA) has read **5** or **6** on all **7** tests. Without it, sunlight burns chlorine off quickly and readings swing; step 5 matters more than its position suggests."
+        ],
+        "steps": {
+          "2": [
+            "Acid lowers alkalinity as well as pH. Finish step 1 and retest before adding acid."
+          ]
+        }
+      }
+    }
   }
 ]
