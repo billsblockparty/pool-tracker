@@ -437,5 +437,192 @@
         }
       ]
     }
+  },
+  {
+    "id": "t-20261206-1029",
+    "fc": 15,
+    "tc": 15,
+    "ph": 7.1,
+    "ta": 0,
+    "ch": 532,
+    "cya": 5,
+    "fe": 0.1,
+    "cu": 0.4,
+    "po4": 0,
+    "salt": 3040,
+    "createdAt": "2026-12-07T00:42:38Z",
+    "date": "2026-12-06",
+    "time": "10:29",
+    "nextTest": "2026-12-13",
+    "score": 40,
+    "source": "Store",
+    "plan": {
+      "steps": [
+        {
+          "n": 1,
+          "key": "ta",
+          "title": "Raise alkalinity",
+          "items": [
+            {
+              "kind": "do",
+              "text": "With the pump running, spread alkalinity increaser over the water: **12 lb 10 oz** in total, never more than **9 lb** at once."
+            },
+            {
+              "kind": "do",
+              "text": "Retest after adding half."
+            },
+            {
+              "kind": "wait",
+              "text": "If you add it in more than one dose, wait **4 hours** between doses."
+            },
+            {
+              "kind": "wait",
+              "text": "Wait **4 hours** after the last dose."
+            }
+          ],
+          "notes": [
+            {
+              "kind": "tip",
+              "text": "Don't add it on the same day as calcium increaser."
+            },
+            {
+              "kind": "tip",
+              "text": "Changing alkalinity also changes pH. Retest both afterwards."
+            }
+          ]
+        },
+        {
+          "n": 2,
+          "key": "ch",
+          "title": "Prevent scale (high calcium)",
+          "items": [
+            {
+              "kind": "do",
+              "text": "With the pump running, add stain and scale preventer: **6 fl oz**, once a month."
+            },
+            {
+              "kind": "wait",
+              "text": "Wait **30 minutes**."
+            }
+          ],
+          "notes": [
+            {
+              "kind": "tip",
+              "text": "Keep an eye on calcium hardness through the season."
+            },
+            {
+              "kind": "tip",
+              "text": "Don't add water clarifier or algaecide on the same day."
+            }
+          ]
+        },
+        {
+          "n": 3,
+          "key": "fc",
+          "title": "Lower free chlorine",
+          "items": [
+            {
+              "kind": "do",
+              "text": "With the pump running, add chlorine neutraliser: **1 lb 9 oz**."
+            },
+            {
+              "kind": "wait",
+              "text": "Wait **30 minutes**."
+            }
+          ],
+          "notes": [
+            {
+              "kind": "safety",
+              "text": "Don't swim until free chlorine is **2–4 ppm**."
+            },
+            {
+              "kind": "tip",
+              "text": "Don't add more than this amount. Turn the salt generator down if chlorine stays high."
+            }
+          ]
+        },
+        {
+          "n": 4,
+          "key": "cya",
+          "title": "Raise stabiliser (CYA)",
+          "items": [
+            {
+              "kind": "do",
+              "text": "Clean the filter."
+            },
+            {
+              "kind": "choose",
+              "lead": "Add one of these:",
+              "options": [
+                {
+                  "name": "Liquid stabiliser",
+                  "amount": "**1 gal 34 fl oz**",
+                  "detail": "Pour into the skimmer with the pump running."
+                },
+                {
+                  "name": "Granular stabiliser",
+                  "amount": "**3 lb 6 oz**",
+                  "detail": "In two halves: mix each in a bucket of pool water, pour into the skimmer, wait **2 hours** between halves."
+                }
+              ]
+            },
+            {
+              "kind": "wait",
+              "text": "Wait **2 hours**."
+            }
+          ],
+          "notes": [
+            {
+              "kind": "tip",
+              "text": "With granular, don't clean the filter for **72 hours**. Retest after **24 hours** (liquid) or **72 hours** (granular)."
+            },
+            {
+              "kind": "tip",
+              "text": "Don't add phosphate remover during this treatment."
+            }
+          ]
+        }
+      ],
+      "weekly": [
+        {
+          "item": "Salt generator",
+          "amount": "FC **1–4 ppm**",
+          "note": "Set the generator to hold this"
+        },
+        {
+          "item": "Shock",
+          "amount": "**10 oz**",
+          "note": null
+        },
+        {
+          "item": "Weekly maintenance treatment",
+          "amount": "**5 fl oz**",
+          "note": null
+        },
+        {
+          "item": "Algaecide",
+          "amount": "**3 fl oz**",
+          "note": "Only with heavy use, animals or debris"
+        }
+      ],
+      "claudeNotes": {
+        "overall": [
+          "Free and total chlorine read exactly **15** again, as on Nov 9 and Nov 24, and alkalinity read **0** on all three. **15** looks like the top of the test's range, and chlorine this high can throw off the alkalinity and pH tests. Worth asking the store whether to bring chlorine down (step 3) and retest before adding the full **12 lb 10 oz** in step 1.",
+          "Free chlorine has been above **4** on **5** of the last **6** tests. That points to the salt generator output being set high; the store's step 3 tip says to turn it down.",
+          "Stabiliser (CYA) has read **5** or **6** on all **8** tests. Step 4 has been in every plan and the level hasn't moved, so it looks like it hasn't been added yet."
+        ],
+        "steps": {
+          "1": [
+            "pH is **7.1**, just under range, and there's no pH step this time. Alkalinity increaser raises pH a little, so retest pH after this step."
+          ]
+        }
+      }
+    },
+    "edits": [
+      {
+        "at": "2026-12-07T00:42:38Z",
+        "what": "Imported from the store's emailed PDF (verified); metals step left out and steps renumbered; generic product names; chlorine neutraliser and stain and scale preventer have no mapped generic name (plain description used)."
+      }
+    ]
   }
 ]
